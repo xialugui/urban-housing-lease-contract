@@ -7,7 +7,7 @@ license = "MIT"
 description = "城镇房屋租赁合同。Urban Housing Lease Contract."
 repository = "https://github.com/xialugui/urban-housing-lease-contract"
 keywords = ["housing lease", "房屋租赁", "contract", "合同"]
-categories = ["thesis"]
+categories = ["text"]
 exclude = [
     ".github",
     "docs",
